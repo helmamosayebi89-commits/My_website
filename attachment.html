@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرفی من</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #10101c;
+    color: white;
+    line-height: 1.8;
+}
+
+header {
+    padding: 25px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #191929;
+}
+
+header h2 {
+    color: #b58cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #b58cff;
+}
+
+.hero p {
+    color: #c5c5d5;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #9c6bff;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #b58cff;
+    margin-bottom: 25px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #222239;
+    padding: 25px;
+    border-radius: 15px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    background: #34304e;
+}
+
+footer {
+    background: #191929;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Website</h2>
+    <nav>
+        <a href="#about">درباره من</a>
+        <a href="#skills">مهارت‌ها</a>
+        <a href="#contact">ارتباط</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>سلام، من <span>یک طراح خلاق</span> هستم</h1>
+    <p>
+        به دنیای خلاقیت و تکنولوژی خوش آمدید.
+        من به طراحی، برنامه‌نویسی و ساخت ایده‌های جذاب علاقه دارم.
+    </p>
+    <a href="#about" class="btn">بیشتر بدانید</a>
+</div>
+
+<section id="about">
+    <h2>درباره من</h2>
+    <p>
+        من علاقه‌مند به طراحی دیجیتال و تکنولوژی هستم
+        و تلاش می‌کنم ایده‌ها را به پروژه‌های زیبا تبدیل کنم.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>مهارت‌های من</h2>
+
+    <div class="skills">
+        <div class="skill">
+            <h3>Photoshop</h3>
+            <p>طراحی گرافیکی</p>
+        </div>
+
+        <div class="skill">
+            <h3>AI Editing</h3>
+            <p>ساخت و تدوین ویدیو</p>
+        </div>
+
+        <div class="skill">
+            <h3>HTML & CSS</h3>
+            <p>طراحی صفحات وب</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>ارتباط با من</h2>
+    <p>برای همکاری و ارتباط با من پیام دهید.</p>
+    <a href="mailto:example@gmail.com" class="btn">
+        ارسال ایمیل
+    </a>
+</section>
+
+<footer>
+    © 2026 تمامی حقوق محفوظ است.
+</footer>
+
+</body>
+</html>
